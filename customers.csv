@@ -1,0 +1,12 @@
+customer_type,customer_id,name,email,city,personal_id,org_number
+private,C001,Anna Holm,anna@exempel.se,Malmö,19900101-0001,
+business,C002,Nordform AB,info@nordform.se,Lund,,556000-0001
+private,C003,Erik Lind,erik.lind@exempel.se,Stockholm,19850412-1122,
+private,C004,Sara Berg,sara.berg@exempel.se,Göteborg,19930923-3344,
+business,C005,Svea Handel AB,kontakt@sveahandel.se,Stockholm,,556111-2233
+private,C006,Omar Ali,omar.ali@exempel.se,Uppsala,19880219-5566,
+business,C007,Kista Bygg & Design AB,hej@kistabygg.se,Stockholm,,556222-3344
+private,C008,Maja Ek,maja.ek@exempel.se,Malmö,19971105-7788,
+business,C009,Västkust Logistik AB,order@vastkustlogistik.se,Göteborg,,556333-4455
+private,C010,Liam Nyström,liam.nystrom@exempel.se,Lund,19910730-9900,
+business,C011,Malmö Kontorsservice AB,faktura@malmokontor.se,Malmö,,556444-5566

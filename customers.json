@@ -1,0 +1,101 @@
+[
+  {
+    "customer_type": "private",
+    "customer_id": "C001",
+    "name": "Anna Holm",
+    "email": "anna@exempel.se",
+    "city": "Malmö",
+    "personal_id": "19900101-0001",
+    "org_number": ""
+  },
+  {
+    "customer_type": "business",
+    "customer_id": "C002",
+    "name": "Nordform AB",
+    "email": "info@nordform.se",
+    "city": "Lund",
+    "personal_id": "",
+    "org_number": "556000-0001"
+  },
+  {
+    "customer_type": "private",
+    "customer_id": "C003",
+    "name": "Erik Lind",
+    "email": "erik.lind@exempel.se",
+    "city": "Stockholm",
+    "personal_id": "19850412-1122",
+    "org_number": ""
+  },
+  {
+    "customer_type": "private",
+    "customer_id": "C004",
+    "name": "Sara Berg",
+    "email": "sara.berg@exempel.se",
+    "city": "Göteborg",
+    "personal_id": "19930923-3344",
+    "org_number": ""
+  },
+  {
+    "customer_type": "business",
+    "customer_id": "C005",
+    "name": "Svea Handel AB",
+    "email": "kontakt@sveahandel.se",
+    "city": "Stockholm",
+    "personal_id": "",
+    "org_number": "556111-2233"
+  },
+  {
+    "customer_type": "private",
+    "customer_id": "C006",
+    "name": "Omar Ali",
+    "email": "omar.ali@exempel.se",
+    "city": "Uppsala",
+    "personal_id": "19880219-5566",
+    "org_number": ""
+  },
+  {
+    "customer_type": "business",
+    "customer_id": "C007",
+    "name": "Kista Bygg & Design AB",
+    "email": "hej@kistabygg.se",
+    "city": "Stockholm",
+    "personal_id": "",
+    "org_number": "556222-3344"
+  },
+  {
+    "customer_type": "private",
+    "customer_id": "C008",
+    "name": "Maja Ek",
+    "email": "maja.ek@exempel.se",
+    "city": "Malmö",
+    "personal_id": "19971105-7788",
+    "org_number": ""
+  },
+  {
+    "customer_type": "business",
+    "customer_id": "C009",
+    "name": "Västkust Logistik AB",
+    "email": "order@vastkustlogistik.se",
+    "city": "Göteborg",
+    "personal_id": "",
+    "org_number": "556333-4455"
+  },
+  {
+    "customer_type": "private",
+    "customer_id": "C010",
+    "name": "Liam Nyström",
+    "email": "liam.nystrom@exempel.se",
+    "city": "Lund",
+    "personal_id": "19910730-9900",
+    "org_number": ""
+  },
+  {
+    "customer_type": "business",
+    "customer_id": "C011",
+    "name": "Malmö Kontorsservice AB",
+    "email": "faktura@malmokontor.se",
+    "city": "Malmö",
+    "personal_id": "",
+    "org_number": "556444-5566"
+  }
+]
