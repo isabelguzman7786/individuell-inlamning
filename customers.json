@@ -97,5 +97,14 @@
     "city": "Malmö",
     "personal_id": "",
     "org_number": "556444-5566"
+  },
+  {
+    "customer_type": "business",
+    "customer_id": "2233",
+    "name": "Mapei",
+    "email": "mapei@email.com",
+    "city": "Stockolm",
+    "personal_id": "",
+    "org_number": "3322"
   }
 ]
