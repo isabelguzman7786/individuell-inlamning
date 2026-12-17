@@ -9,7 +9,7 @@ from models import (
 )
 
 class CustomerRegister:
-    """Manages customer, search, filtering, and CSV/JSON persistence."""
+    """Manages customers, search, filtering, and CSV/JSON persistence."""
     def __init__(self) -> None:
         self._customers: list[Customer] = []
 
